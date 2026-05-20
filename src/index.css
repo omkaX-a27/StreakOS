@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&family=Syne:wght@400..800&family=Inter:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-heading: "Syne", "Inter", sans-serif;
+  --font-sans: "Syne", "Inter", sans-serif;
+  --font-mono: "Space Mono", monospace;
+  
+  --color-brand-bg: #0a0a0a;
+  --color-brand-card: #111111;
+  --color-brand-input: #1a1a1a;
+  --color-brand-accent: #E24B4A;
+  --color-brand-success: #1D9E75;
+  --color-brand-text-primary: #f0f0f0;
+  --color-brand-text-secondary: #888888;
+  --color-brand-text-tertiary: #555555;
+  --color-brand-border-default: rgba(255, 255, 255, 0.08);
+  --color-brand-border-hover: rgba(255, 255, 255, 0.15);
+}
+
+@layer base {
+  body {
+    background-color: var(--color-brand-bg);
+    color: var(--color-brand-text-primary);
+    font-family: var(--font-sans);
+  }
+}
+
+/* Custom scrollbars for a sleek look */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-brand-bg);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-brand-input);
+  border-radius: 99px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-brand-accent);
+}
